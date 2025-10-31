@@ -1,0 +1,16 @@
+[2025-10-30T14:23:54.038Z] INFO: Created uploads directory: C:\Users\91977\Documents\WORK\2024\Soulcity\backend\uploads\logos
+[2025-10-30T14:23:54.105Z] INFO: 
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║          🚀 SOUL CITY RP SERVER STARTED 🚀                 ║
+║                                                            ║
+║  Server Information:                                       ║
+║  ├─ 📍 Port: 5000                                            ║
+║  ├─ 🌍 Environment: development                                ║
+║  ├─ 📅 Time: 30/10/2025, 7:53:54 pm               ║
+║  ├─ 🔗 Base URL: http://localhost:5000/api              ║
+║  ├─ 📊 Health: http://localhost:5000/api/health         ║
+║  └─ ✅ Ready to accept connections                          ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+  

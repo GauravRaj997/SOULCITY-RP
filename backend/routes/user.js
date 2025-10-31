@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const userController = require('../controllers/userController');
+const authMiddleware = require('../middleware/auth');
+const { validateProfileUpdate, validatePasswordChange, handleValidationErrors } = require('../middleware/validate');
+router.get('/profile', authMiddleware, userController.getUserProfile);
+router.put('/profile', authMiddleware, validateProfileUpdate, handleValidationErrors, userController.updateUserProfile);
+router.post('/change-password', authMiddleware, validatePasswordChange, handleValidationErrors, userController.changePassword);
+router.get('/search', authMiddleware, userController.searchUsers);
+router.get('/:id', userController.getUserById);
+router.delete('/account', authMiddleware, userController.deleteAccount);
+module.exports = router;

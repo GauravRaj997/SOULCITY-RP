@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const authController = require('../controllers/authController');
+const authMiddleware = require('../middleware/auth');
+const { validateSignup, validateLogin, handleValidationErrors } = require('../middleware/validate');
+router.post('/signup', validateSignup, handleValidationErrors, authController.signup);
+router.post('/login', validateLogin, handleValidationErrors, authController.login);
+router.post('/logout', authMiddleware, authController.logout);
+router.post('/refresh-token', authController.refreshToken);
+router.get('/verify', authMiddleware, authController.verify);
+module.exports = router;
